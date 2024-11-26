@@ -29,6 +29,7 @@ Compute nodes host virtual machines (VMs) and manage computational tasks. High C
 
 **2. Controller Nodes**
 Controller nodes manage OpenStack services like Keystone (identity), Glance (image), and Nova (compute management).
+
 ![image](https://github.com/user-attachments/assets/f8be54d6-6c31-4360-989c-6afd2e0ab7a8)
 
 **3. Storage Nodes**
