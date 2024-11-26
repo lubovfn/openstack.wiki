@@ -1,5 +1,5 @@
 
-# Installing OpenStack-Ansible manually on Ubuntu involves multiple detailed steps. Below is a full manual guide to set up OpenStack-Ansible, step by step.
+# Installing OpenStack-Ansible manually on Ubuntu, step by step.
 
 ## Step 1: Prepare the System
 
